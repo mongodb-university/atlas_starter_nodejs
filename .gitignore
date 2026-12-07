@@ -1,0 +1,42 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Node modules
+node_modules/
+jspm_packages/
+
+# Build files
+dist/
+build/
+
+# Environment variables
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.swp
+
+# Coverage files
+coverage/
+
+# Debugger files
+*.tgz
+.nyc_output/
+
+# Temporary files
+tmp/
+temp/
+config.bat
